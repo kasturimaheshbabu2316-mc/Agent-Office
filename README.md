@@ -1,4 +1,4 @@
-# Pixel Office - 3D Data Analyst Workspace
+# Agent-Office - 3D Data Analyst Workspace
 
 A 3D pixel animated office environment with multi-agent orchestration for data analysis workflows. Works offline-first with optional online sync.
 

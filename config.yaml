@@ -1,0 +1,61 @@
+target_role: Data Analyst
+target_city: Hyderabad
+keywords:
+- sql
+- python
+- tableau
+- power bi
+- excel
+- analytics
+- data visualization
+- reporting
+my_skills:
+- sql
+- python
+- pandas
+- excel
+- tableau
+- power bi
+- statistics
+- data cleaning
+- data visualization
+experience_years: 1
+db_path: edgedash.db
+min_fit_score: 25
+sources:
+- arbeitnow
+llm_provider: gemini
+llm_model: gemini-3.6-flash
+use_mock_fetcher: false
+skill_aliases:
+  k8s: kubernetes
+  k3s: kubernetes
+  js: javascript
+  es6: javascript
+  es2015: javascript
+  nodejs: node
+  node.js: node
+  postgres: postgresql
+  psql: postgresql
+  pg: postgresql
+  gcp: gcp
+  google cloud: gcp
+  google cloud platform: gcp
+  aws: aws
+  azure: azure
+  ml: machine learning
+  deep learning: deep learning
+  cicd: ci/cd
+  ci cd: ci/cd
+  etl: etl
+  dbt: dbt
+  rabbitmq: rabbitmq
+  kafka: kafka
+  prometheus: prometheus
+  grafana: grafana
+min_score_spread: 10
+min_score_stdev: 5
+max_empty_extraction_pct: 20
+max_skills_per_listing: 20
+min_gap_sample: 3
+max_data_age_days: 3
